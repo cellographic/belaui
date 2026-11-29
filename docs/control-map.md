@@ -1,4 +1,4 @@
-# Cellographic Bela UI — Control Map (v0.95 — all pages defined)
+# Cellographic Bela UI — Control Map (v0.96 — all pages defined)
 
 **Status:** all 12 pages approved by Scott (v0.77). Items marked ❓ under "Open items" are to verify while building.
 
@@ -35,6 +35,13 @@ Total capacitive pads: 14 (P1–P5, P6–P8, TRIG1–TRIG4, OK, CANCEL), all on 
 ---
 
 **Pad order** ✅ (v0.95): on the left rib **P5 is nearest the neck**, then P4, P3, P2, with **P1 furthest** from the neck. On the corner piece **P6 is nearest the back edge** (toward the player), P7 in the middle, **P8 nearest the face**. Etched symbols: see the UI etching package.
+
+**Physical build** (v0.96; full detail in the fabrication packages):
+- Pads are plain 1 mm stainless plates, **no screws**. Each sits in a pocket behind a 3 mm face panel whose lip overlaps every pad edge by **2 mm**; panel and pads are bonded with adhesive. Each pad still needs a wire bonded to its back.
+- Pad plates (along × across the rib, mm): **P1–P5 22 × 48 · TRIG1–4 67 × 48 · OK/CANCEL 25 × 27 · P6–P8 38 × 31**. Visible window = plate minus 4 mm.
+- Face panel material ❓ (choose one): **brushed aluminium** (must be insulated so it doesn't short the pads), **method A**: laminated silver PETG/polycarbonate layers, or **method B**: formed ABS painted gloss silver.
+- Etched symbols: P1 Lead · P2 Iron · P3 Platinum · P4 Gold · P5 Silver · P6 Arsenic · P7 Phosphorus · P8 Magnesium · OK Apollo · CANCEL Artemis (turned 90° clockwise) · TRIG1 Sudden · TRIG2 Solar System · TRIG3 Marden Eye (turned 90° clockwise) · TRIG4 Golden Tree. Tops point toward the neck.
+- Bend radii in the drawings are placeholders until the ribs are measured.
 
 ## 2. The grammar (the same on every page)
 
@@ -859,6 +866,8 @@ Set-and-forget settings for the instrument itself, saved with the hand **OK / CA
 History notes describe what changed at the time; later versions can override them (e.g. CTRL, added in v0.24, was scrapped in v0.38).
 
 **v0.59:** Version notes moved here from the top of the document; title updated; a leftover v0.24.1 note about CTRL removed (CTRL was scrapped in v0.38).
+
+**v0.96:** Physical build summary added: screwless pads, 2 mm panel overlap, pad sizes, panel material options, etched symbols.
 
 **v0.95:** Pad order recorded: P5 nearest the neck, P1 furthest; P6 at the back edge, P8 at the face.
 
